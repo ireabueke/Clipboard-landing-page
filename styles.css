@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #4c545d;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.hero {
+  background: url("./images/bg-header-desktop.png") no-repeat center/cover;
+  padding: 6rem 2rem 4rem;
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  margin: 1rem 0 0.5rem;
+}
+
+p {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  color: #9fabb2;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+ul {
+  list-style: none;
+}
+.button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.ios-btn {
+  background: #26baa4;
+}
+
+.mac-btn {
+  background: #6173ff;
+}
+
+.section {
+  padding: 4rem 2rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.features-text {
+  max-width: 650px;
+  margin: 0 auto 3rem;
+}
+
+.features-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.img {
+  max-width: 500px;
+  width: 100%;
+}
+
+.large {
+  max-width: 800px;
+}
+
+.features {
+  max-width: 400px;
+}
+
+.feature {
+  margin-bottom: 2rem;
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.tool {
+  max-width: 300px;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+}
+
+.tool img {
+  height: 40px;
+}
+
+.footer {
+  display: flex;
+  background: #f5f6f8;
+  padding: 3rem 2rem;
+  flex-wrap: wrap;
+  gap: 8rem;
+  justify-content: center;
+  align-items: center;
+}
+.footer-logo {
+  height: 30px;
+  width: 30px;
+}
+
+.footer div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4c545d;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 0 0.5rem;
+}
+
+.attribution {
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
